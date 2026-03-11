@@ -6,6 +6,7 @@
 }
 
 body {
+    font-family: cursive;
     padding: 20px;
     max-width: 1000px;
     margin: 0 auto;
@@ -41,6 +42,7 @@ section {
 }
 
 aside {
+   
     background-color: #3689c8;
     flex: 1;
     margin-bottom: 0;
