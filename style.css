@@ -22,6 +22,8 @@ header, nav, section, aside, article, footer {
 header {
     background-color: #5093a9;
     color: white;
+    text-align: center;
+    align-content:center;
 }
 
 nav {
